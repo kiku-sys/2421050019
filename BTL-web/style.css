@@ -1,0 +1,172 @@
+body{
+    margin: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 90px;
+}
+.nut-bam{
+    padding: 10px 24px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: rgba(230, 160, 186, 0.495);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:20px;
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    padding: 0 20px;  
+    align-items: center;
+    background-color: white;
+    font-size: 20px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 999;
+}
+.danh-muc{
+    .logo{
+        height: 40px;
+        width: 194px;
+    }
+}
+.danh-sach-muc{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding:0;
+}
+.muc{
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+.muc:hover{
+    background-color: rgba(230, 160, 186, 0.495);
+}
+
+.lien-ket-muc{
+    text-decoration: none;
+    color: black;
+}
+.dang-chon{
+    background-color: rgba(230, 160, 186, 0.495);
+    color:black;
+    
+}
+.bia {
+    position: relative;
+    width: 100vh;
+    height: 70vh;
+    margin: auto;
+    border-radius: 15px;
+    overflow: hidden;
+    
+}
+
+.anh-banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin:auto;
+    height: 100%;
+    object-fit: fill;
+    opacity: 0;
+    z-index: 0;
+    animation: tuDongChay 15s infinite;
+    display: block;
+}
+.anh-banner:nth-child(1) { animation-delay: 0s; }
+.anh-banner:nth-child(2) { animation-delay: 3s; }
+.anh-banner:nth-child(3) { animation-delay: 6s; }
+.anh-banner:nth-child(4) { animation-delay: 9s; }
+.anh-banner:nth-child(5) { animation-delay: 12s; }
+
+@keyframes tuDongChay {
+    0%   { opacity: 0; }
+    4%   { opacity: 1; }  /* Hiện rõ */
+    20%  { opacity: 1; }  /* Giữ nguyên hết 3 giây (20% của 15s) */
+    24%  { opacity: 0; }  /* Mờ dần nhường cho ảnh sau */
+    100% { opacity: 0; }
+}
+main{
+    .khoi{
+        display:flex;
+        .ben-trai{
+            width: 10%;
+            height: 50vh;
+            padding-top: 65vh;
+            img{
+                width: 130%;
+            }
+        }
+        
+        .giua{
+            width: 75%;
+            margin: 70px auto;
+            .the-loai{
+                width:95%;
+                height:auto;
+                margin: 100px auto ;
+            }
+
+            .danh-sach-truyen{
+                display:flex;
+                justify-content: space-between;
+                margin: auto;
+            }
+
+            .truyen{
+                width: 19%;
+                height: 40vh;
+                text-decoration: none;
+                color:black;
+                img{
+                    height: 100%;
+                    width: 90%;
+                    margin: auto;
+                    border-radius: 10px;
+                }
+            }
+        }
+        .ben-phai{
+            width: 10%;
+            height: 50vh;
+            display: flex;
+            justify-content: end;
+            padding-top: 140px;
+        }
+    }
+}
+.ten-the-loai{
+    display:flex;
+    justify-content: space-between;
+}
+.xem-tiep {
+    color: pink;
+    text-decoration: none;
+}
+
+footer{
+    background-color: #ededf8;
+}
+.chan-trang{
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    .thong-tin{
+        margin:auto 30px ;
+        h3,p{
+            margin: 0px 0px 5px 0px;
+        }
+    }
+    .avata{
+        width: 30%;
+        border-radius: 20px;
+        padding-left: 50%;
+        padding-bottom: 20px;
+    }
+}
