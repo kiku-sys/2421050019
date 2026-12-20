@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website bán hàng thời trang</title>
+<style>
+    body{
+        margin:0;
+    }
+    header{
+        background-color:rgb(91, 170, 238);
+        display:flex;
+    }
+    ul{
+        display : flex;
+        gap:10px;
+        
+    }
+    li{
+        list-style: none;
+        padding-top: 5px;
+    }
+    a{
+        text-decoration: none;
+        color:black;
+    }
+    .logo{
+        width:50px;
+        height:30px;
+        margin:0;
+    }
+    .muc:hover{
+        background-color:cornsilk;
+        border-radius: 10px;
+    }
+    .nut{
+        background-color: blue;
+        width:30px;
+        height:30px;
+        
+        margin: 10px;
+    }
+    .ket-qua{
+        display: flex;
+        gap: 5px;
+    }
+    .cac-muc{
+        width:20%;
+        height: 20vh;
+        img{
+            width:100%;
+            border-radius: 10px;
+        }
+    }
+    input{
+        border-radius: 5px;
+        padding:10px;
+        background-color: azure;
+        color: black;
+    }
+    .tim-kiem{
+        
+    }
+    .bo-loc{
+        display:flex;
+        justify-content: space-between;
+        gap:20px;
+        margin-bottom: 15px;;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <nav class="danh-muc">
+            <ul>
+                <img class="logo" src="../Nexflix/logo.svg">
+                <li class="muc"><a href="a">KHÁM PHÁ</a></li>
+                <li class="muc"><a href="a">DANH MỤC</a></li>
+                <li class="muc"><a href="a">SẢN PHẨM</a></li>
+                <li class="muc"><a href="a">HỖ TRỢ</a></li>
+            </ul>
+        </nav>
+        <div class="nut">
+            <a href="a">TK</a>
+        </div>
+    </header>
+    <main>
+        <div class="muc-tk">
+            <h3>TÌM KIẾM / BỘ LỌC</h3>
+            <div class="bo-loc">
+                <div class="tim-kiem"><input type="text" placeholder="Từ khóa"></div>
+                <div class="tim-kiem"><input type="text" placeholder="Địa điểm"></div>
+                <div class="tim-kiem"><input type="text" placeholder="Danh mục"></div>
+                <div class="tim-kiem"><input type="text" placeholder="Giá/ngày"></div>
+            </div>
+            
+        </div>
+        <div><button>Tìm kiếm</button></div>
+        <div class="muc-kq">
+            <div><h3>DANH MỤC / KẾT QUẢ</h3></div>
+            <div>
+                <div class="ket-qua">
+                    <div class="cac-muc">
+                        <img src="../Nexflix/avt1.png" alt="">
+                        <p>nội dung 1</p>
+                    </div>
+                    <div class="cac-muc">
+                        <img src="../Nexflix/avt1.png" alt="">
+                        <p>hình ảnh 1</p>
+                    </div>
+                    <div class="cac-muc">
+                        <img src="../Nexflix/avt1.png" alt="">
+                    </div>
+                    <div class="cac-muc">
+                        <img src="../Nexflix/avt1.png" alt="">
+                    </div>
+                    <div class="cac-muc">
+                        <img src="../Nexflix/avt1.png" alt="">
+                    </div>
+                    <div class="cac-muc">
+                        <img src="../Nexflix/avt1.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        Thông tin liên hệ - Liên kết - Bản quyền
+    </footer>
+</body>
+</html>

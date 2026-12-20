@@ -54,18 +54,20 @@ header{
 .the-loai{
     width: 90%;
     margin: 10px auto;
+    height: auto;
 }
 .danh-sach-phim{
     display:flex;
-    justify-content: space-between;
+    justify-content:flex-start;
+    gap:10px;
 }
 .phim{
-    width: 19%;
-    height: 20vh;
+    width: 15%;
     img{
         width: 100%;
         border-radius: 20px;
     }
+
 }
 .nhan-vat{
     display: flex;
